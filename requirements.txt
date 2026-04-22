@@ -1,0 +1,8 @@
+PyQt5
+python-docx
+PyPDF2
+Pillow
+pymupdf
+reportlab
+comtypes
+pywin32
